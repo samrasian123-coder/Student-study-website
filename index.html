@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Hub - Gujranwala's Premier Educational Platform</title>
+    <meta name="description" content="Access downloadable notes, past papers, interactive MCQ modules, and an AI Quiz Generator in Gujranwala.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <nav class="navbar glass">
+        <div class="logo">
+            <span class="gradient-text">StudyHub</span><span class="subtext">Gujranwala</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#notes">Notes</a></li>
+            <li><a href="#papers">Past Papers</a></li>
+            <li><a href="#mcqs">MCQs</a></li>
+            <li><a href="#ai">AI Generator</a></li>
+        </ul>
+        <button class="btn-primary">Get Started</button>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+            <div class="hero-container">
+                <div class="hero-text">
+                    <div class="badge">Elevate Your Learning</div>
+                    <h1 class="bold-headline">Empowering Students in <span class="gradient-text">Gujranwala</span></h1>
+                    <p class="hero-subtext">The ultimate educational ecosystem. Access premium notes, interactive MCQs, past papers, and AI-powered learning tools all in one place.</p>
+                    <div class="search-bar glass">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        <input type="text" placeholder="Search subjects, notes, or topics...">
+                        <button class="btn-primary">Search</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card glass float-anim">
+                        <div class="card-header">
+                            <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Physics Mechanics</h3>
+                            <div class="progress-bar"><div class="progress" style="width: 78%"></div></div>
+                            <p>78% Completion</p>
+                        </div>
+                    </div>
+                    <div class="visual-card glass float-anim-delayed">
+                        <div class="card-icon">⚡</div>
+                        <h4>AI Quiz Gen</h4>
+                        <p>Generate in 2s</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="notes" class="section">
+            <div class="section-header">
+                <h2>Downloadable <span class="gradient-text">Notes</span></h2>
+                <p>Curated study materials aligned with the latest syllabus.</p>
+            </div>
+            <div class="grid-container">
+                <div class="glass-card note-card">
+                    <div class="card-tag">Chemistry</div>
+                    <h3>Organic Chemistry Vol. 1</h3>
+                    <p>Comprehensive notes on hydrocarbons, polymers, and stereochemistry.</p>
+                    <button class="btn-secondary">Download PDF</button>
+                </div>
+                <div class="glass-card note-card">
+                    <div class="card-tag">Mathematics</div>
+                    <h3>Calculus & Analytics</h3>
+                    <p>Step-by-step problem solving for derivatives and integration.</p>
+                    <button class="btn-secondary">Download PDF</button>
+                </div>
+                <div class="glass-card note-card">
+                    <div class="card-tag">Biology</div>
+                    <h3>Genetics & Evolution</h3>
+                    <p>Detailed diagrams and conceptual breakdowns for pre-med students.</p>
+                    <button class="btn-secondary">Download PDF</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="papers" class="section bg-darker">
+            <div class="section-header">
+                <h2>Past Papers <span class="gradient-text">Grid</span></h2>
+                <p>Prepare effectively with 10 years of categorized past papers.</p>
+            </div>
+            <div class="papers-grid">
+                <!-- Grid of papers -->
+                <div class="paper-item glass">2025 Board Exams</div>
+                <div class="paper-item glass">2024 Board Exams</div>
+                <div class="paper-item glass">2023 Board Exams</div>
+                <div class="paper-item glass">2022 Board Exams</div>
+                <div class="paper-item glass">2021 Board Exams</div>
+                <div class="paper-item glass">2020 Board Exams</div>
+            </div>
+        </section>
+
+        <section id="mcqs" class="section">
+            <div class="section-header">
+                <h2>Interactive <span class="gradient-text">MCQ Modules</span></h2>
+                <p>Test your knowledge with real-time feedback.</p>
+            </div>
+            <div class="mcq-container glass">
+                <div class="mcq-header">
+                    <span class="subject">Physics • Chapter 4</span>
+                    <span class="timer">14:59</span>
+                </div>
+                <h3 class="mcq-question">What is the SI unit of electric charge?</h3>
+                <div class="mcq-options">
+                    <div class="option">A. Ampere</div>
+                    <div class="option">B. Volt</div>
+                    <div class="option selected">C. Coulomb</div>
+                    <div class="option">D. Ohm</div>
+                </div>
+                <button class="btn-primary mt-4">Next Question ➔</button>
+            </div>
+        </section>
+
+        <section id="ai" class="section bg-darker">
+            <div class="ai-dashboard glass">
+                <div class="ai-sidebar">
+                    <h3>⚡ AI Generator</h3>
+                    <ul>
+                        <li class="active">Quiz Maker</li>
+                        <li>Summary Gen</li>
+                        <li>Flashcards</li>
+                    </ul>
+                </div>
+                <div class="ai-main">
+                    <h2>Generate Custom Quiz</h2>
+                    <textarea class="glass-input" placeholder="Paste your text or enter a topic here (e.g., 'Newton's Laws of Motion')..."></textarea>
+                    <div class="ai-controls">
+                        <select class="glass-select">
+                            <option>Difficulty: Medium</option>
+                            <option>Difficulty: Hard</option>
+                        </select>
+                        <select class="glass-select">
+                            <option>10 Questions</option>
+                            <option>20 Questions</option>
+                        </select>
+                        <button class="btn-primary glow-btn">Generate Now ✧</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>Student Study Hub</h3>
+                <p>Empowering the next generation of leaders in Gujranwala.</p>
+                <div class="contact-details">
+                    <p>📍 123 Education Road, Satellite Town, Gujranwala</p>
+                    <p>✉️ hello@studentstudyhub.pk</p>
+                    <p>📞 +92 300 1234567</p>
+                </div>
+            </div>
+            <div class="footer-widget glass">
+                <h4>Your Performance</h4>
+                <div class="stat">
+                    <span>Quizzes Completed</span>
+                    <strong>42</strong>
+                </div>
+                <div class="stat">
+                    <span>Average Score</span>
+                    <strong class="text-green">85%</strong>
+                </div>
+                <div class="stat-chart">
+                    <div class="bar" style="height: 40%"></div>
+                    <div class="bar" style="height: 60%"></div>
+                    <div class="bar" style="height: 50%"></div>
+                    <div class="bar" style="height: 80%"></div>
+                    <div class="bar" style="height: 90%"></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Student Study Hub. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
